@@ -1,0 +1,48 @@
+
+
+body{
+    background-color: white;
+}
+
+.galeria{
+    width: 900px;
+    margin: 10px auto;
+}
+
+.contenedor-titulo{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.fila{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+}
+
+.fila-1{
+    background: gold;
+}
+
+.fila-2{
+    background: skyblue;
+}
+
+.fila-3{
+    background: lightcoral;
+}
+
+img{
+    width: 180px;
+    background: white;
+    border: 2px solid white;
+}
+
+.pie-de-pagina{
+    background: lightgreen;
+    text-align: center;
+    padding: 10px;
+}
