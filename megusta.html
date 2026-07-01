@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Core Me Gusta- Network</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <div class="titulo">
+        <h1>Network</h1>
+    </div>
+
+    <div class="main">
+        <div class="perfil-columna">
+            <div class="tarjeta-perfil">
+                <div class="perfil">
+                    <i class="bi bi-person-circle"></i>
+                </div>
+                <h2>Adrien Desplatz</h2>
+            </div>
+        </div>
+
+        <div class="feed-columna">
+            <h2 class="feed-titulo">Your Feed</h2>
+
+            <div class="tarjeta-feed">
+                <div class="feed-header">
+                    <h3>Linn O.</h3>
+                    <div class="like">
+                        <span id="likes-linn">0</span>
+                        <span>like(s)</span>
+                        <button class="btn-like" onclick="darLikeLinn()">Like</button>
+                    </div>
+                </div>
+                <p class="feed-texto">Acabo de configurar este nuevo bot de Discord, cuéntenme que opinan ustedes. <a href="#">link</a></p>
+            </div>
+
+            <div class="tarjeta-feed">
+                <div class="feed-header">
+                    <h3>Lina K.</h3>
+                    <div class="like">
+                        <span id="likes-lina">0</span>
+                        <span>like(s)</span>
+                        <button class="btn-like" onclick="darLikeLina()">Like</button>
+                    </div>
+                </div>
+                <p class="feed-texto">Acabo de terminar este <a href="#">nuevo comic</a>, denle un vistazo.</p>
+            </div>
+
+            <div class="tarjeta-feed">
+                <div class="feed-header">
+                    <h3>Mateo H.</h3>
+                    <div class="like">
+                        <span id="likes-mateo">0</span>
+                        <span>like(s)</span>
+                        <button class="btn-like" onclick="darLikeMateo()">Like</button>
+                    </div>
+                </div>
+                <p class="feed-texto">No puedo dejar de escuchar este <a href="#">album</a>. ¿A quién más le gusta?</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
