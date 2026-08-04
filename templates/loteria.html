@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Loteria</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+</head>
+<body>
+
+    <h1>Loteria Mexicana</h1>
+
+    <div class="tablero">
+        {% for fila in tablero %}
+            <div class="fila">
+                {% for carta in fila %}
+                    <div class="carta {{ carta.color }}">
+                        {{ carta.texto }}
+                    </div>
+                {% endfor %}
+            </div>
+        {% endfor %}
+    </div>
+
+</body>
+</html>
