@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Futuro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="p-4 text-center mb-4 fw-bold">
+
+    {% if session['tipo_destino'] == 'bueno' %}
+        <h1>
+            Soy el adivino del Dojo, <span class="text-success">{{ session['nombre'] }}</span> tendrá un viaje muy largo dentro de 
+            <span class="text-primary">{{ session['numero'] }}</span> años a 
+            <span class="text-warning">{{ session['lugar'] }}</span> y estará el resto de sus días preparando 
+            <span class="text-info">{{ session['comida'] }}</span> para todas las personas que quiere.
+        </h1>
+
+        <h1>Cambió de profesión y ahora es <span class="text-danger" >{{ session['profesion'] }}</span>.</h1>
+    {% else %}
+        <h1>
+            Soy el adivino del Dojo, <span class="text-success">{{ session['nombre'] }}</span> tendrá 
+            <span class="text-primary">{{ session['numero'] }}</span> años de mala suerte, nunca conocerá 
+            <span class="text-warning">{{ session['lugar'] }}</span> y jamás volvió a comer 
+            <span class="text-info">{{ session['comida'] }}</span>.
+        </h1>
+    {% endif %}
+
+    <a href="/reiniciar">¡Jugar de nuevo!</a>
+
+</body>
+</html>
