@@ -52,7 +52,7 @@ iterarDiccionario(cantantes)
 def iterarDiccionario2(llave, lista):
     for diccionario in lista:
         if llave in diccionario:
-            print(dicc[llave])
+            print(diccionario[llave])
 
 print(" 3 - Obtener valores de una lista de diccionarios")
 print("Nombres:")
