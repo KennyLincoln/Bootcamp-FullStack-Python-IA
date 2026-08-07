@@ -10,8 +10,7 @@
     <h1 class="fw-bold mb-4">Nuevo Estudiante</h1>
 
     <form action="/estudiante/crear" method="post" class="col-md-5">
-        <!-- Curso primero según mock -->
-        <div class="mb-3 row align-items-center">
+        <div class="mb-3 row">
             <label for="curso_id" class="col-sm-3 col-form-label fw-bold">Curso:</label>
             <div class="col-sm-9">
                 <select name="curso_id" id="curso_id" class="form-select border-dark" required>
@@ -22,21 +21,21 @@
             </div>
         </div>
 
-        <div class="mb-3 row align-items-center">
+        <div class="mb-3 row">
             <label for="nombre" class="col-sm-3 col-form-label fw-bold">Nombre:</label>
             <div class="col-sm-9">
                 <input type="text" name="nombre" id="nombre" class="form-control border-dark" required>
             </div>
         </div>
 
-        <div class="mb-3 row align-items-center">
+        <div class="mb-3 row">
             <label for="apellido" class="col-sm-3 col-form-label fw-bold">Apellido:</label>
             <div class="col-sm-9">
                 <input type="text" name="apellido" id="apellido" class="form-control border-dark" required>
             </div>
         </div>
 
-        <div class="mb-3 row align-items-center">
+        <div class="mb-3 row">
             <label for="edad" class="col-sm-3 col-form-label fw-bold">Edad:</label>
             <div class="col-sm-9">
                 <input type="number" name="edad" id="edad" class="form-control border-dark" required>
@@ -44,11 +43,11 @@
         </div>
 
         <div class="mt-4">
-            <button type="submit" class="btn btn-outline-dark border-2 px-4 shadow-sm mb-3">Crear</button>
+            <button type="submit" class="btn btn-outline-dark px-4 mb-3">Crear</button>
         </div>
 
         <div>
-            <a href="/cursos" class="text-primary text-decoration-underline fs-5">Inicio</a>
+            <a href="/cursos" class="text-primary fs-5">Inicio</a>
         </div>
     </form>
 </body>
