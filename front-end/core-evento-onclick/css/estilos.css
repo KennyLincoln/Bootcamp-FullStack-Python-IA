@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: white;
+    font-family: Arial, sans-serif;
+}
+
+.main {
+    width: 100%;
+    max-width: 1300px;
+    margin: auto;
+}
+
+.nav {
+    background: #cccccc;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    margin-bottom: 25px;
+    border: 1px solid #999999;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: black;
+}
+
+.buscar-bar {
+    flex: 1;
+    max-width: 600px;
+    margin: 0 20px;
+}
+
+.buscar-bar input {
+    width: 100%;
+    padding:8px;
+    font-size: 12px;
+    border: 1px solid #777777;
+}
+
+.btn-login {
+    background: #0080ff;
+    color: white;
+    border: 1px solid #0055b3;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.evento-principal {
+    display: flex;
+    gap: 30px;
+}
+
+.evento-izquierda {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.evento-derecha {
+    flex: 1;
+}
+
+.tarjeta {
+    background: white;
+    border: 1px solid black;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.tarjeta-titulo {
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.cursiva-texto {
+    font-style: italic;
+    color: #333333;
+    font-size: 13px;
+}
+
+.plural-texto {
+    font-weight: normal;
+    color: black;
+    font-size: 15px;
+}
+
+.texto {
+    font-size: 13px;
+    line-height: 1.4;
+    color: black;
+}
+
+.btn-like {
+    align-self: flex-start;
+    background: #ffffcc;
+    border: 1px solid black;
+    padding: 6px 12px;
+    font-size: 14px;
+    cursor: pointer;
+    box-shadow: 1px 1px 0px black;
+}
+
+.tarjeta-derecha {
+    padding: 15px;
+    gap: 15px;
+}
+
+.texto-derecha {
+    font-size: 14px;
+    font-weight: normal;
+}
+
+.btn-agregar {
+    background: #008000;
+    color: white;
+    border: 1px solid #004d00;
+    padding: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    max-width: 250px;
+}
