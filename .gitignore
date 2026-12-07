@@ -1,0 +1,16 @@
+# Entornos y dependencias
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+
+# Secretos: nunca subir
+.env
+*.env
+!.env.example
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
