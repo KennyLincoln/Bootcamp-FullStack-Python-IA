@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitas</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="p-4">
+
+    <h2>Visitas</h2>
+
+    <p>Has visitado esta página {{ visitas }} veces</p>
+    <p>El contador se ha reiniciado {{ reinicios }} veces</p>
+
+    <form action="/aumentar_dos" method="post" class="mb-2">
+        <button type="submit" class="btn btn-success">+2 Visitas</button>
+    </form>
+
+    <form action="/reiniciar" method="post" class="mb-3">
+        <button type="submit" class="btn btn-warning">Reiniciar visitas</button>
+    </form>
+
+    <form action="/incrementar" method="post" class="d-flex gap-2 mb-3">
+        <input type="number" name="cantidad" class="form-control" style="width: 100px;" required>
+        <button type="submit" class="btn btn-primary">Sumar</button>
+    </form>
+
+    <a href="/destruir_sesion" class="btn btn-danger">Destruir sesion</a>
+
+</body>
+</html>
