@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: white;
+}
+
+.main{
+    width: 1050px;
+    margin: auto;
+}
+
+.nav {
+    background: #383737;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.enlaces {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.enlaces a {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.btn-logout {
+    background: #10b7d4;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.perfil {
+    display: flex;
+    gap: 60px;
+    padding: 0 20px;
+}
+
+.perfil-izquierda {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.perfil-derecha {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.tarjeta {
+    background: white;
+    border-radius: 10px;
+    border: 1px solid #dcdcdc;
+    box-shadow: 2px 2px 0px 0px #dcdcdc;
+}
+
+.tarjeta-principal h1 {
+    margin-bottom: 10px;
+}
+
+.tarjeta-principal h4 {
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.tarjeta-principal p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.tarjeta-superior {
+    height: 110px;
+    background: #10b7d4;
+    border-radius: 10px 10px 0 0;
+}
+
+.tarjeta-principal {
+    padding: 30px;
+}
+
+.usuario {
+    display: flex;
+    flex-direction: column;
+}
+
+.imagen {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid white;
+    margin-top: -95px;
+    object-fit: cover;
+}
+
+.usuario h2 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+.usuario h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+    font-weight: normal;
+}
+
+
+.btn-edit {
+    align-items: center;
+    color: #003cff;
+    width: 100px;
+    text-decoration: none;
+    font-size: 15px;
+    background-color: white;
+    border: none;
+}
+
+.tarjeta-educacion {
+    padding: 15px;
+}
+
+.tarjeta-educacion h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #232323;
+}
+
+.tarjeta-conexion {
+    background: white;
+    border-radius: 5px;
+    border: 1px solid #dcdcdc;
+    padding: 30px;
+    box-shadow: 2px 2px 0px 0px #dcdcdc;
+
+}
+
+.tarjeta-conexion h3 {
+    font-size: 26px;
+    margin-bottom: 10px;
+    color: #3c3c3c;
+    
+}
+
+.lista-usuarios {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.item-usuario {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.info-usuario {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.info-usuario img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+.info-usuario span {
+    font-size: 16px;
+    color: #232323;
+}
+
+.imagen-border {
+    border: 2px solid #10b7d4;
+    border-radius: 20%;
+
+}
+
+.acciones {
+    display: flex;
+    gap: 20px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.btn-aceptar {
+    color: #e2849f;
+}
+
+.btn-rechazar {
+    color: #e2849f;
+}
